@@ -284,27 +284,126 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
             ""id"": ""1ced0541-f2c4-4916-8a44-5fe73a15ad78"",
             ""actions"": [
                 {
-                    ""name"": ""New action"",
-                    ""type"": ""Button"",
-                    ""id"": ""bfe3334d-5407-4c8d-b0e0-01f54730c964"",
-                    ""expectedControlType"": """",
+                    ""name"": ""MoveCar"",
+                    ""type"": ""Value"",
+                    ""id"": ""79f6ddb4-82d0-46d8-9f20-aa1b02a3df01"",
+                    ""expectedControlType"": ""Vector2"",
                     ""processors"": """",
                     ""interactions"": """",
-                    ""initialStateCheck"": false,
+                    ""initialStateCheck"": true,
                     ""priority"": 0
                 }
             ],
             ""bindings"": [
                 {
-                    ""name"": """",
-                    ""id"": ""0616d30f-18ed-49a4-b95d-7751fd640afb"",
-                    ""path"": """",
+                    ""name"": ""2D Vector"",
+                    ""id"": ""fad9737b-1d75-43ef-9292-63ff0cbfc502"",
+                    ""path"": ""2DVector"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""New action"",
-                    ""isComposite"": false,
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": true,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": ""Up"",
+                    ""id"": ""50098c4a-4f4c-49eb-9180-12bf0f4191e1"",
+                    ""path"": ""<Keyboard>/w"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""Down"",
+                    ""id"": ""2c7b02fe-85db-40c5-b18a-86a5134c8bd5"",
+                    ""path"": ""<Keyboard>/s"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""Left"",
+                    ""id"": ""b2453d52-542b-4a62-b218-7edc4a61080f"",
+                    ""path"": ""<Keyboard>/d"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""Right"",
+                    ""id"": ""79031ea9-ee5b-4cde-8a83-24db894d1b0c"",
+                    ""path"": ""<Keyboard>/a"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""2D Vector"",
+                    ""id"": ""8d3009a3-610d-43f2-929a-e22b50d7b918"",
+                    ""path"": ""2DVector"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": true,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": ""up"",
+                    ""id"": ""7f189d3a-c36a-4acb-8332-f26afb668c5e"",
+                    ""path"": ""<Keyboard>/upArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""down"",
+                    ""id"": ""94ac478a-946f-4735-9311-c1bc224aae96"",
+                    ""path"": ""<Keyboard>/downArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""left"",
+                    ""id"": ""c0b03d5f-e450-40d5-a5b1-03f065b21d70"",
+                    ""path"": ""<Keyboard>/rightArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""right"",
+                    ""id"": ""d306a689-7df5-4b06-ae37-2eee5573a5b6"",
+                    ""path"": ""<Keyboard>/leftArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveCar"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
                 }
             ]
         }
@@ -319,7 +418,7 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
         m_Player_PrimaryAction = m_Player.FindAction("PrimaryAction", throwIfNotFound: true);
         // Car
         m_Car = asset.FindActionMap("Car", throwIfNotFound: true);
-        m_Car_Newaction = m_Car.FindAction("New action", throwIfNotFound: true);
+        m_Car_MoveCar = m_Car.FindAction("MoveCar", throwIfNotFound: true);
     }
 
     ~@MultiplayerControlMap()
@@ -530,7 +629,7 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
     // Car
     private readonly InputActionMap m_Car;
     private List<ICarActions> m_CarActionsCallbackInterfaces = new List<ICarActions>();
-    private readonly InputAction m_Car_Newaction;
+    private readonly InputAction m_Car_MoveCar;
     /// <summary>
     /// Provides access to input actions defined in input action map "Car".
     /// </summary>
@@ -543,9 +642,9 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
         /// </summary>
         public CarActions(@MultiplayerControlMap wrapper) { m_Wrapper = wrapper; }
         /// <summary>
-        /// Provides access to the underlying input action "Car/Newaction".
+        /// Provides access to the underlying input action "Car/MoveCar".
         /// </summary>
-        public InputAction @Newaction => m_Wrapper.m_Car_Newaction;
+        public InputAction @MoveCar => m_Wrapper.m_Car_MoveCar;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -572,9 +671,9 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
         {
             if (instance == null || m_Wrapper.m_CarActionsCallbackInterfaces.Contains(instance)) return;
             m_Wrapper.m_CarActionsCallbackInterfaces.Add(instance);
-            @Newaction.started += instance.OnNewaction;
-            @Newaction.performed += instance.OnNewaction;
-            @Newaction.canceled += instance.OnNewaction;
+            @MoveCar.started += instance.OnMoveCar;
+            @MoveCar.performed += instance.OnMoveCar;
+            @MoveCar.canceled += instance.OnMoveCar;
         }
 
         /// <summary>
@@ -586,9 +685,9 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
         /// <seealso cref="CarActions" />
         private void UnregisterCallbacks(ICarActions instance)
         {
-            @Newaction.started -= instance.OnNewaction;
-            @Newaction.performed -= instance.OnNewaction;
-            @Newaction.canceled -= instance.OnNewaction;
+            @MoveCar.started -= instance.OnMoveCar;
+            @MoveCar.performed -= instance.OnMoveCar;
+            @MoveCar.canceled -= instance.OnMoveCar;
         }
 
         /// <summary>
@@ -666,11 +765,11 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
     public interface ICarActions
     {
         /// <summary>
-        /// Method invoked when associated input action "New action" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// Method invoked when associated input action "MoveCar" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
         /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnNewaction(InputAction.CallbackContext context);
+        void OnMoveCar(InputAction.CallbackContext context);
     }
 }

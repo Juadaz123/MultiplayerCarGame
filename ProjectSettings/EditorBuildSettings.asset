@@ -6,13 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/PA4/AGARTitle.unity
-    guid: 4c46c80d02c3d56cab220866657e8064
+    path: Assets/Scenes/FInal/CarTitleGame.unity
+    guid: 9b98bfa5023eb8a4e8b17add99bb47c3
   - enabled: 1
     path: Assets/Scenes/PA4/LobbyAGAR.unity
     guid: d7a3eae944f5cd8eeb4beb018c19301d
   - enabled: 1
-    path: Assets/Scenes/PA4/pruebas.unity
-    guid: 793d859c1dc6d248da734c73da89ce99
+    path: Assets/Scenes/FInal/GameFinal.unity
+    guid: 489d22670fa2ab04691d30e5d07c8c78
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
