@@ -1192,7 +1192,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &754139727
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1208,9 +1208,9 @@ RectTransform:
   - {fileID: 1006694929}
   m_Father: {fileID: 2106518364}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 100, y: -300}
   m_SizeDelta: {x: 200, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &754139729
@@ -2345,7 +2345,7 @@ MonoBehaviour:
   NetworkConfig:
     ProtocolVersion: 0
     NetworkTransport: {fileID: 1778335578}
-    PlayerPrefab: {fileID: 786516827089503901, guid: fdb9224c227d39e3ca9cebd46b9dfb1e, type: 3}
+    PlayerPrefab: {fileID: 2332969661841790020, guid: 0acd7ca8bb0cf264590558e15bf92537, type: 3}
     Prefabs:
       NetworkPrefabsLists:
       - {fileID: 11400000, guid: de1521a9fb73f5c9aa3bdede628a71b1, type: 2}
@@ -2689,7 +2689,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -11, y: 231}
+  m_AnchoredPosition: {x: 22, y: 89}
   m_SizeDelta: {x: 200, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2106518365

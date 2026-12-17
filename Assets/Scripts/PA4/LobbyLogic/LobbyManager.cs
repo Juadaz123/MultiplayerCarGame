@@ -157,7 +157,7 @@ public class LobbyManager : MonoBehaviour
 
             if (NetworkManager.Singleton.StartHost())
             {
-                NetworkManager.Singleton.SceneManager.LoadScene("AGAR", LoadSceneMode.Single);
+                NetworkManager.Singleton.SceneManager.LoadScene("pruebas", LoadSceneMode.Single);
             }
             else
             {
