@@ -104,6 +104,7 @@ public class ServerAuthPlayerMovement : NetworkBehaviour
         if (Application.isFocused) RequestPrimaryActionServerRpc();
     }
 
+    
     [ServerRpc]
     private void UpdateKeyboardInputServerRpc(Vector2 inputDir)
     {

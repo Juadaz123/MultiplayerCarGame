@@ -170,7 +170,7 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
                 {
                     ""name"": ""Left"",
                     ""id"": ""7346445a-29fe-4ddf-892d-af7bad918148"",
-                    ""path"": ""<Keyboard>/d"",
+                    ""path"": ""<Keyboard>/a"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -181,7 +181,7 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
                 {
                     ""name"": ""Right"",
                     ""id"": ""c17899a7-6ec1-4658-a09c-023b07c315f2"",
-                    ""path"": ""<Keyboard>/a"",
+                    ""path"": ""<Keyboard>/d"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -225,7 +225,7 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
                 {
                     ""name"": ""left"",
                     ""id"": ""5c451ea8-5dc5-4a9c-b17d-0b0c48782a62"",
-                    ""path"": ""<Keyboard>/rightArrow"",
+                    ""path"": ""<Keyboard>/leftArrow"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -236,7 +236,7 @@ public partial class @MultiplayerControlMap: IInputActionCollection2, IDisposabl
                 {
                     ""name"": ""right"",
                     ""id"": ""47bda391-d70e-469f-8da2-7137af101b7b"",
-                    ""path"": ""<Keyboard>/leftArrow"",
+                    ""path"": ""<Keyboard>/rightArrow"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
